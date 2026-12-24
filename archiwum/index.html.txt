@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10233d">
+  <meta name="description" content="Praktyczny e-book PDF do matury podstawowej z matematyki: diagnoza braków, omówienia działów, ćwiczenia z odpowiedziami i plan nauki na 12 tygodni.">
+  <meta property="og:title" content="Matura z matematyki — plan, zadania, system powtórek">
+  <meta property="og:description" content="Uporządkuj przygotowania do matury podstawowej z matematyki. Zobacz, co zawiera e-book PDF.">
+  <meta property="og:type" content="website">
+  <title>Matura z matematyki — plan, zadania, system powtórek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Przygotuj naukę do matury w uporządkowany sposób <span>•</span> E-book PDF</div>
+  <header class="site-header">
+    <a class="brand" href="#start" aria-label="Matura z matematyki — strona główna"><span class="brand-mark">∑</span><span>MATURA<span class="brand-light"> / MATEMATYKA</span></span></a>
+    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" aria-label="Nawigacja główna">
+      <a href="#ebook">E-book</a><a href="#zawartosc">Co jest w środku</a><a href="#korzysci">Korzyści</a><a href="#dla-kogo">Dla kogo</a><a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#oferta">Zobacz ofertę <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="start">
+    <section class="hero section-wrap">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Praktyczny przewodnik • poziom podstawowy</p>
+        <h1>Matura z matematyki.<br><em>Wreszcie plan,</em><br>którego możesz się trzymać.</h1>
+        <p class="hero-lead">Od diagnozy braków do pracy z arkuszem. E-book pomaga uporządkować powtórki, ćwiczyć najważniejsze zagadnienia i kontrolować postępy — krok po kroku.</p>
+        <div class="hero-points"><span><b>12 tygodni</b> planu nauki</span><span><b>Ćwiczenia</b> z odpowiedziami</span><span><b>PDF</b> • 36 stron A4</span></div>
+        <div class="hero-actions"><a class="button button-primary" href="#oferta">Przejdź do oferty <span>→</span></a><a class="text-link" href="#zawartosc">Zobacz, co znajdziesz w środku <span>↓</span></a></div>
+        <p class="micro-note">Bez obietnic cudów. Z konkretnym planem do samodzielnej pracy.</p>
+      </div>
+      <div class="hero-art reveal" aria-label="Wizualizacja e-booka i materiałów do nauki">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="floating-note note-top"><span>01</span> Diagnoza braków</div>
+        <div class="book-3d"><img src="assets/okladka-rzeczywista.png" alt="Rzeczywista okładka e-booka Matura z matematyki" /></div>
+        <div class="floating-note note-bottom"><span>12</span> tygodni nauki</div>
+        <div class="math-stamp">f(x) = ax² + bx + c</div>
+      </div>
+    </section>
+
+    <section class="trust-strip"><div><span class="strip-icon">01</span><span><b>Diagnoza na start</b><small>Sprawdź, co już umiesz</small></span></div><div><span class="strip-icon">02</span><span><b>Plan na 12 tygodni</b><small>Wiesz, co robić dalej</small></span></div><div><span class="strip-icon">03</span><span><b>Ćwiczenia i odpowiedzi</b><small>Trenuj samodzielnie</small></span></div><div><span class="strip-icon">04</span><span><b>Kontrola postępów</b><small>Ucz się na błędach</small></span></div></section>
+
+    <section class="problem section-wrap" id="ebook">
+      <div class="section-kicker">01 / Znasz to?</div>
+      <div class="split-heading"><h2>Najtrudniej czasem<br><em>po prostu zacząć.</em></h2><p>Masz przed sobą wiele działów, arkusze i wzory. Łatwo wpaść w tryb przypadkowej nauki — dziś trochę funkcji, jutro geometria, a po tygodniu trudno ocenić, czy coś ruszyło do przodu.</p></div>
+      <div class="problem-grid">
+        <article class="problem-card"><span class="problem-number">A</span><h3>Nie wiesz, od czego zacząć</h3><p>Wszystko wydaje się równie pilne, więc trudno wybrać pierwszy temat.</p></article>
+        <article class="problem-card"><span class="problem-number">B</span><h3>Wracają te same błędy</h3><p>Rozwiązujesz zadania, ale nie zapisujesz, co poszło nie tak i do czego wrócić.</p></article>
+        <article class="problem-card"><span class="problem-number">C</span><h3>Brakuje regularności</h3><p>Uczysz się zrywami, bez jasnego planu tygodnia i mierzenia postępów.</p></article>
+      </div>
+    </section>
+
+    <section class="solution section-wrap">
+      <div class="solution-copy"><div class="section-kicker">02 / Prostszy system</div><h2>Jeden przewodnik.<br><em>Jasny następny krok.</em></h2><p>E-book prowadzi od krótkiej diagnozy, przez powtórkę najważniejszych działów, aż do ćwiczeń mieszanych i pracy z arkuszem. Nie musisz zgadywać, jak zorganizować naukę — dostajesz strukturę, którą możesz dopasować do swojego tempa.</p><ul class="check-list"><li>Najpierw rozpoznajesz luki i ustawiasz priorytety.</li><li>Pracujesz w krótkich, konkretnych sesjach.</li><li>Ćwiczysz zadania i sprawdzasz odpowiedzi.</li><li>Wracasz do błędów zamiast powtarzać wszystko od zera.</li></ul><a class="text-link" href="#zawartosc">Poznaj zawartość e-booka <span>→</span></a></div>
+      <div class="method-card"><div class="method-top"><span>PRZYKŁADOWA SESJA</span><span>45 MIN</span></div><div class="method-line"><b>05′</b><span>Przypomnij metodę z poprzedniej sesji</span></div><div class="method-line"><b>10′</b><span>Przejdź przez krótki przykład</span></div><div class="method-line"><b>20′</b><span>Rozwiąż 4–8 zadań</span></div><div class="method-line"><b>07′</b><span>Sprawdź rozwiązania i oznacz błędy</span></div><div class="method-line"><b>03′</b><span>Zapisz cel kolejnej sesji</span></div><div class="method-foot">Mały, powtarzalny krok zamiast chaotycznego maratonu.</div></div>
+    </section>
+
+    <section class="contents section-wrap" id="zawartosc">
+      <div class="section-kicker">03 / Zajrzyj do środka</div><div class="section-title-row"><h2>Co znajdziesz<br><em>w e-booku?</em></h2><p>To nie jest zbiór luźnych wskazówek. To uporządkowany materiał do samodzielnej pracy — od diagnozy, przez zagadnienia, po plan powtórek.</p></div>
+      <div class="contents-grid">
+        <div class="contents-list">
+          <article><span>01</span><div><h3>Diagnoza i plan działania</h3><p>Test startowy, klucz odpowiedzi, macierz priorytetów i plan przygotowań na 12 tygodni.</p></div></article>
+          <article><span>02</span><div><h3>Najważniejsze działy matematyki</h3><p>Liczby, algebra, równania, funkcje, funkcja kwadratowa, ciągi, geometria, trygonometria, statystyka i prawdopodobieństwo.</p></div></article>
+          <article><span>03</span><div><h3>Rozwiązywanie zadań</h3><p>Przykłady krok po kroku, zadania tekstowe, zapis rozwiązań otwartych i strategia pracy z arkuszem.</p></div></article>
+          <article><span>04</span><div><h3>Ćwiczenia i karty pracy</h3><p>Bank ćwiczeń z odpowiedziami, dziennik błędów, tygodniowy planer i kontrola postępów.</p></div></article>
+        </div>
+        <div class="sample-stack"><div class="sample-label">PODGLĄD RZECZYWISTYCH STRON</div><div class="sample-pages"><figure class="sample sample-back"><img src="assets/podglad-03.png" alt="Przykładowa strona z ćwiczeniami i odpowiedziami" /></figure><figure class="sample sample-mid"><img src="assets/podglad-02.png" alt="Przykładowa strona z planem i organizacją nauki" /></figure><figure class="sample sample-front"><img src="assets/podglad-01.png" alt="Przykładowa strona e-booka z diagnozą i zagadnieniami" /></figure></div><p class="sample-caption">Podgląd przedstawia wybrane strony z publikacji. Pełny plik PDF otrzymuje kupujący po zakupie.</p></div>
+      </div>
+      <div class="chapter-tags"><span>Liczby i procenty</span><span>Algebra</span><span>Równania</span><span>Funkcje</span><span>Ciągi</span><span>Geometria</span><span>Trygonometria</span><span>Statystyka</span><span>Arkusze</span></div>
+    </section>
+
+    <section class="benefits" id="korzysci"><div class="section-wrap"><div class="section-kicker">04 / Co zyskujesz?</div><div class="benefit-heading"><h2>Więcej porządku<br><em>w przygotowaniach.</em></h2><p>Po przepracowaniu materiału możesz lepiej zaplanować naukę i świadomiej ćwiczyć. Efekt zależy od regularności, poziomu wyjściowego i czasu, który poświęcisz na zadania.</p></div><div class="benefit-grid"><article><div class="benefit-icon">↗</div><h3>Wiesz, co powtarzać</h3><p>Diagnoza pomaga wskazać tematy, które wymagają uwagi w pierwszej kolejności.</p></article><article><div class="benefit-icon">◷</div><h3>Uczysz się w rytmie</h3><p>Plan 12 tygodni i schemat sesji pomagają zamienić zamiar w konkretne działanie.</p></article><article><div class="benefit-icon">✓</div><h3>Rozumiesz swoje błędy</h3><p>Odpowiedzi i dziennik błędów wspierają samodzielne sprawdzanie rozwiązań.</p></article><article><div class="benefit-icon">⌁</div><h3>Ćwiczysz różne typy zadań</h3><p>Powtarzasz zarówno rachunki, jak i zadania otwarte oraz pracę z arkuszem.</p></article></div></div></section>
+
+    <section class="audience section-wrap" id="dla-kogo"><div class="audience-copy"><div class="section-kicker">05 / Czy to dla Ciebie?</div><h2>Dla osób, które chcą przygotowywać się <em>bardziej świadomie.</em></h2><p>Materiał jest przeznaczony dla uczniów przygotowujących się do matury podstawowej z matematyki, szczególnie gdy potrzebują uporządkować podstawy i sposób pracy.</p></div><div class="audience-lists"><div><h3>To może być dobry wybór, jeśli:</h3><ul class="check-list"><li>nie wiesz, które działy wymagają powtórki,</li><li>masz zaległości i chcesz wrócić do podstaw,</li><li>potrzebujesz planu nauki na kolejne tygodnie,</li><li>chcesz samodzielnie ćwiczyć i analizować błędy.</li></ul></div><div class="not-for"><h3>Warto wiedzieć</h3><p>E-book nie jest kursem wideo ani indywidualnymi korepetycjami. Nie zastępuje pełnego podręcznika, aktualnych wymagań CKE ani regularnego rozwiązywania zadań.</p></div></div></section>
+
+    <section class="offer-wrap" id="oferta"><div class="offer section-wrap"><div class="offer-visual"><div class="offer-book"><img src="assets/okladka-rzeczywista.png" alt="Okładka e-booka Matura z matematyki" /></div><div class="offer-sticker">PDF<br><small>36 stron A4</small></div></div><div class="offer-copy"><div class="section-kicker">06 / Wybierz swój plan</div><h2>Matura z matematyki</h2><p class="offer-subtitle">Plan • Zadania • System powtórek</p><p>Praktyczny przewodnik do matury podstawowej — od diagnozy braków do samodzielnej pracy z arkuszem.</p><ul class="offer-includes"><li>19 rozdziałów tematycznych i praktycznych</li><li>12-tygodniowy plan przygotowań</li><li>Przykłady, ćwiczenia i odpowiedzi</li><li>Dziennik błędów i karty kontroli postępów</li></ul><div class="price-row"><div><span class="price-label">Cena produktu</span><strong class="price">[UZUPEŁNIJ CENĘ] zł</strong></div><span class="format-tag">Plik PDF</span></div><button class="button button-primary buy-button" type="button">Kup teraz <span>→</span></button><p class="checkout-note">Link do płatności nie został jeszcze podany. Po skonfigurowaniu Naffy, Easycart lub innej platformy wklej adres koszyka w pliku <code>config.js</code>.</p><div class="secure-note"><span>⌑</span> Bezpieczna płatność i automatyczna dostawa wymagają konfiguracji platformy sprzedażowej.</div></div></div></section>
+
+    <section class="faq section-wrap" id="faq"><div class="section-kicker">07 / FAQ</div><div class="faq-layout"><div><h2>Masz pytania?<br><em>Sprawdź odpowiedzi.</em></h2><p>Najważniejsze informacje o pliku i sposobie korzystania z materiału.</p></div><div class="faq-list">
+      <details><summary>W jakim formacie otrzymam e-booka?<span>+</span></summary><p>Produkt został przygotowany jako plik PDF w formacie A4. Pełny plik powinien być udostępniany kupującym przez skonfigurowaną platformę sprzedażową, a nie publiczny katalog strony.</p></details>
+      <details><summary>Jak otrzymam e-booka po zakupie?<span>+</span></summary><p>Sposób dostawy zależy od wybranej platformy (np. Naffy lub Easycart). Po jej skonfigurowaniu kupujący powinien otrzymać link do pobrania lub dostęp do produktu. Ten mechanizm nie jest jeszcze podłączony.</p></details>
+      <details><summary>Czy mogę czytać go na telefonie?<span>+</span></summary><p>Tak. PDF można otworzyć na telefonie, tablecie lub komputerze w standardowej przeglądarce PDF. Na małym ekranie część tabel może wymagać powiększenia.</p></details>
+      <details><summary>Czy potrzebuję specjalnego programu?<span>+</span></summary><p>Nie. Wystarczy dowolna aplikacja do odczytu plików PDF, dostępna na większości telefonów i komputerów.</p></details>
+      <details><summary>Czy e-book jest odpowiedni dla początkujących?<span>+</span></summary><p>Materiał zaczyna się od diagnozy i porządkowania podstaw, dlatego może być pomocny także przy zaległościach. Nie zastępuje jednak nauki od zera z nauczycielem ani pełnego kursu.</p></details>
+      <details><summary>Czy e-book gwarantuje zdanie matury?<span>+</span></summary><p>Nie. To narzędzie do organizacji powtórek i ćwiczeń. Wynik egzaminu zależy m.in. od poziomu wyjściowego, regularności pracy i opanowania wymagań egzaminacyjnych.</p></details>
+    </div></div></section>
+  </main>
+
+  <footer class="footer"><div class="footer-main section-wrap"><a class="brand brand-footer" href="#start"><span class="brand-mark">∑</span><span>MATURA<span class="brand-light"> / MATEMATYKA</span></span></a><p>Praktyczny plan przygotowań do matury podstawowej z matematyki.</p><div class="footer-links"><a href="#dane-sprzedawcy">Dane sprzedawcy</a><a href="#regulamin">Regulamin</a><a href="#prywatnosc">Polityka prywatności</a><a href="mailto:[UZUPEŁNIJ ADRES E-MAIL]">Kontakt</a></div><small>© <span id="year"></span> • Wszystkie prawa zastrzeżone</small></div><div class="legal-placeholders section-wrap" id="dane-sprzedawcy"><p><b>Przed publikacją uzupełnij:</b> nazwę i dane sprzedawcy, adres, NIP (jeśli dotyczy), e-mail kontaktowy, regulamin, politykę prywatności oraz informacje o prawie odstąpienia od umowy i zgodzie na dostarczenie treści cyfrowej przed upływem terminu odstąpienia — zgodnie z właściwymi przepisami.</p><span id="regulamin"></span><span id="prywatnosc"></span></div></footer>
+
+  <dialog class="checkout-dialog" id="checkout-dialog"><div class="dialog-inner"><button class="dialog-close" aria-label="Zamknij okno">×</button><span class="dialog-mark">↗</span><h2>Link do zakupu nie jest jeszcze podłączony</h2><p>To wersja demonstracyjna strony. Wklej adres strony płatności w <code>config.js</code>, aby przycisk „Kup teraz” prowadził do prawdziwego koszyka.</p><button class="button button-primary dialog-ok">Rozumiem</button></div></dialog>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>

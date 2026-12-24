@@ -1,0 +1,7 @@
+dist/
+node_modules/
+*.pdf
+*.PDF
+*.docx
+.env*
+.DS_Store

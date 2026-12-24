@@ -19,9 +19,18 @@ Bez adresu checkoutu przycisk Kup teraz wyświetla informację demonstracyjną �
 - Zweryfikuj stronę na telefonie i komputerze.
 
 ## Netlify
-Podłącz repozytorium do Netlify. Plik `netlify.toml` ustawia katalog publikacji na root repozytorium.
 
-## Zawartość
-- `index.html` — cała strona, style, skrypt, mockup i demonstracyjne wizualizacje stron
-- `config.js` — adres checkoutu i pole ceny
-- `netlify.toml` — ustawienia publikacji
+Wybierz Add new project → Import a Git repository → GitHub → sebxxy57-creator/testowe.
+Ustaw gałąź produkcyjną main. Katalog bazowy pozostaw pusty.
+Plik netlify.toml definiuje polecenie node build.mjs i katalog dist.
+Po połączeniu zmiany wysłane do main uruchomią wdrożenie. Przy pracy na gałęzi roboczej najpierw scal pull request do main.
+Sprawdź wynik w Deploys. Lokalnie uruchom node build.mjs i python -m http.server 8000 --directory dist.
+
+## Pliki
+
+Strona w index.html zawiera style, skrypt, makietę i ilustracje w CSS.
+W assets zachowano okładkę i trzy podglądy ze stron 4, 7 i 20. Nie zmieniono wyglądu strony, więc nadal korzysta z ilustracji CSS.
+Katalog archiwum zawiera wcześniejszy HTML i opis jako materiały źródłowe. Brakuje oryginalnych oddzielnych styles.css i script.js tej wersji. Netlify nie publikuje archiwum.
+Dodając nowe zasoby do strony, uwzględnij je też w build.mjs. Repozytorium jest publiczne. Nie zapisuj w nim sekretów ani pełnego produktu.
+
+Pole productPrice nie steruje ceną w obecnym szablonie. Zmień ją w index.html oraz usuń komunikaty demonstracyjne w ofercie i FAQ po uruchomieniu sprzedaży.
